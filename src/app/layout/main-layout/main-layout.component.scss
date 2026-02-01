@@ -1,0 +1,10 @@
+.main-layout-wrapper {
+  .layout-container {
+    height: 100vh;
+  }
+
+  .page-content {
+    padding: 16px;
+    min-height: calc(100vh - 128px);
+  }
+}
